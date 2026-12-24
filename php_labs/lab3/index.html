@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 3</title>
+</head>
+<body>
+    <h2>Завантаження зображення</h2>
+    <form action="process.php" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <input type="submit" value="Завантажити">
+    </form>
+
+    <h2>Запис тексту у файл</h2>
+    <form action="text.php" method="POST">
+        <textarea name="text" rows="4" cols="40" required></textarea><br>
+        <input type="submit" value="Записати">
+    </form>
+
+    <p><a href="list.php">Список файлів</a></p>
+</body>
+</html>
